@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="id" class="scroll-smooth">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,7 +9,9 @@
     <!-- Google Fonts: Cormorant Garamond & Plus Jakarta Sans -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
 
     <!-- Font Awesome Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
@@ -73,9 +76,11 @@
         ::-webkit-scrollbar {
             width: 6px;
         }
+
         ::-webkit-scrollbar-track {
             background: #F8F9F6;
         }
+
         ::-webkit-scrollbar-thumb {
             background: #C8B08A;
             border-radius: 999px;
@@ -93,10 +98,12 @@
             font-size: clamp(3.1rem, 8.2vw, 6.8rem);
             line-height: 1.02;
         }
+
         .fluid-cover-title {
             font-size: clamp(2.8rem, 7vw, 4.75rem);
             line-height: 1.06;
         }
+
         .fluid-section-title {
             font-size: clamp(2.15rem, 4.5vw, 3.25rem);
             line-height: 1.15;
@@ -108,6 +115,7 @@
         #cover-screen {
             transition: transform 1.1s var(--ease-curtain), opacity 0.95s ease;
         }
+
         #cover-screen.opened {
             transform: translateY(-100%);
             opacity: 0;
@@ -115,9 +123,15 @@
         }
 
         @keyframes kenBurns {
-            0% { transform: scale(1) translate3d(0, 0, 0); }
-            100% { transform: scale(1.12) translate3d(-1.5%, -1%, 0); }
+            0% {
+                transform: scale(1) translate3d(0, 0, 0);
+            }
+
+            100% {
+                transform: scale(1.12) translate3d(-1.5%, -1%, 0);
+            }
         }
+
         .animate-ken-burns {
             animation: kenBurns 18s ease-in-out infinite alternate;
         }
@@ -127,13 +141,21 @@
                 transform: translateY(100vh) translateX(0) rotate(0deg);
                 opacity: 0;
             }
-            15% { opacity: 0.7; }
-            85% { opacity: 0.5; }
+
+            15% {
+                opacity: 0.7;
+            }
+
+            85% {
+                opacity: 0.5;
+            }
+
             100% {
                 transform: translateY(-12vh) translateX(35px) rotate(180deg);
                 opacity: 0;
             }
         }
+
         .gold-particle {
             position: absolute;
             border-radius: 9999px;
@@ -158,10 +180,22 @@
             will-change: transform, opacity, clip-path;
         }
 
-        .reveal-up { transform: translateY(40px); }
-        .reveal-left { transform: translateX(-44px); }
-        .reveal-right { transform: translateX(44px); }
-        .reveal-scale { transform: scale(0.92); }
+        .reveal-up {
+            transform: translateY(40px);
+        }
+
+        .reveal-left {
+            transform: translateX(-44px);
+        }
+
+        .reveal-right {
+            transform: translateX(44px);
+        }
+
+        .reveal-scale {
+            transform: scale(0.92);
+        }
+
         .reveal-mask {
             clip-path: inset(0 0 100% 0);
             transform: translateY(20px);
@@ -174,19 +208,41 @@
         }
 
         /* Staggered Delays */
-        .delay-100 { transition-delay: 100ms; }
-        .delay-200 { transition-delay: 200ms; }
-        .delay-300 { transition-delay: 300ms; }
-        .delay-400 { transition-delay: 400ms; }
-        .delay-500 { transition-delay: 500ms; }
+        .delay-100 {
+            transition-delay: 100ms;
+        }
+
+        .delay-200 {
+            transition-delay: 200ms;
+        }
+
+        .delay-300 {
+            transition-delay: 300ms;
+        }
+
+        .delay-400 {
+            transition-delay: 400ms;
+        }
+
+        .delay-500 {
+            transition-delay: 500ms;
+        }
 
         /* ==========================================
            COUNTDOWN TICK PULSE
         =========================================== */
         @keyframes tickFlip {
-            0% { transform: translateY(6px); opacity: 0.45; }
-            100% { transform: translateY(0); opacity: 1; }
+            0% {
+                transform: translateY(6px);
+                opacity: 0.45;
+            }
+
+            100% {
+                transform: translateY(0);
+                opacity: 1;
+            }
         }
+
         .tick-anim {
             animation: tickFlip 0.45s var(--ease-cinematic);
         }
@@ -195,18 +251,35 @@
            FLOATING & TIMELINE ANIMATIONS
         =========================================== */
         @keyframes gentleFloat {
-            0%, 100% { transform: translateY(0); }
-            50% { transform: translateY(-8px); }
+
+            0%,
+            100% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-8px);
+            }
         }
+
         .animate-float-gentle {
             animation: gentleFloat 3.2s ease-in-out infinite;
         }
 
         @keyframes pulseRing {
-            0% { box-shadow: 0 0 0 0 rgba(200, 176, 138, 0.55); }
-            70% { box-shadow: 0 0 0 10px rgba(200, 176, 138, 0); }
-            100% { box-shadow: 0 0 0 0 rgba(200, 176, 138, 0); }
+            0% {
+                box-shadow: 0 0 0 0 rgba(200, 176, 138, 0.55);
+            }
+
+            70% {
+                box-shadow: 0 0 0 10px rgba(200, 176, 138, 0);
+            }
+
+            100% {
+                box-shadow: 0 0 0 0 rgba(200, 176, 138, 0);
+            }
         }
+
         .timeline-dot-pulse {
             animation: pulseRing 2.6s ease-out infinite;
         }
@@ -237,6 +310,7 @@
             position: relative;
             overflow: hidden;
         }
+
         .luxury-card::before {
             content: '';
             position: absolute;
@@ -244,27 +318,32 @@
             left: -120%;
             width: 70%;
             height: 100%;
-            background: linear-gradient(
-                115deg,
-                transparent 0%,
-                rgba(255, 255, 255, 0.04) 35%,
-                rgba(255, 255, 255, 0.22) 50%,
-                rgba(255, 255, 255, 0.04) 65%,
-                transparent 100%
-            );
+            background: linear-gradient(115deg,
+                    transparent 0%,
+                    rgba(255, 255, 255, 0.04) 35%,
+                    rgba(255, 255, 255, 0.22) 50%,
+                    rgba(255, 255, 255, 0.04) 65%,
+                    transparent 100%);
             transform: skewX(-20deg);
             transition: left 0.85s var(--ease-cinematic);
             pointer-events: none;
         }
+
         .luxury-card:hover::before {
             left: 150%;
         }
 
         /* Audio Playing Spin & Equalizer Bars */
         @keyframes spin-slow {
-            from { transform: rotate(0deg); }
-            to { transform: rotate(360deg); }
+            from {
+                transform: rotate(0deg);
+            }
+
+            to {
+                transform: rotate(360deg);
+            }
         }
+
         .animate-spin-slow {
             animation: spin-slow 8s linear infinite;
         }
@@ -275,14 +354,17 @@
             pointer-events: none;
             transition: opacity 0.35s var(--ease-cinematic);
         }
+
         #lightbox.open {
             opacity: 1;
             pointer-events: auto;
         }
+
         #lightbox-img {
             transform: scale(0.92);
             transition: transform 0.4s var(--ease-cinematic), opacity 0.3s ease;
         }
+
         #lightbox.open #lightbox-img {
             transform: scale(1);
         }
@@ -294,22 +376,27 @@
         }
     </style>
 </head>
-<body class="bg-offwhite text-charcoal font-sans antialiased locked selection:bg-sage selection:text-white overflow-x-hidden">
+
+<body
+    class="bg-offwhite text-charcoal font-sans antialiased locked selection:bg-sage selection:text-white overflow-x-hidden">
 
     <!-- ==========================================
          0. SCROLL PROGRESS BAR (GOLD TOP LINE)
     =========================================== -->
-    <div id="scroll-progress" class="fixed top-0 left-0 w-full h-[3px] bg-gradient-to-r from-sage via-gold to-gold-light z-[60] pointer-events-none"></div>
+    <div id="scroll-progress"
+        class="fixed top-0 left-0 w-full h-[3px] bg-gradient-to-r from-sage via-gold to-gold-light z-[60] pointer-events-none">
+    </div>
 
     <!-- ==========================================
          1. ANIMATED OPENING COVER SCREEN
     =========================================== -->
-    <section id="cover-screen" class="fixed inset-0 z-50 flex flex-col items-center justify-center bg-charcoal text-offwhite px-5 py-8 text-center overflow-hidden">
+    <section id="cover-screen"
+        class="fixed inset-0 z-50 flex flex-col items-center justify-center bg-charcoal text-offwhite px-5 py-8 text-center overflow-hidden">
         <!-- Ken Burns Background Image -->
         <div class="absolute inset-0 opacity-35 overflow-hidden">
             <img src="Images/image1.png"
-                 onerror="this.src='https://placehold.co/1600x1000/1F2421/C8B08A?text=Aprilia+%26+Kadek+Dwi'"
-                 alt="Cover Background" class="w-full h-full object-cover object-center animate-ken-burns">
+                onerror="this.src='https://placehold.co/1600x1000/1F2421/C8B08A?text=Aprilia+%26+Kadek+Dwi'"
+                alt="Cover Background" class="w-full h-full object-cover object-center animate-ken-burns">
         </div>
         <div class="absolute inset-0 bg-gradient-to-t from-charcoal via-charcoal/70 to-charcoal/45"></div>
 
@@ -317,11 +404,14 @@
         <div id="cover-particles" class="absolute inset-0 overflow-hidden pointer-events-none"></div>
 
         <!-- Kartu Sampul -->
-        <div class="relative z-10 max-w-lg w-full flex flex-col items-center space-y-5 sm:space-y-6 py-9 px-6 sm:px-10 border border-gold/35 rounded-3xl backdrop-blur-md bg-charcoal/35 shadow-2xl">
+        <div
+            class="relative z-10 max-w-lg w-full flex flex-col items-center space-y-5 sm:space-y-6 py-9 px-6 sm:px-10 border border-gold/35 rounded-3xl backdrop-blur-md bg-charcoal/35 shadow-2xl">
             <!-- Aksen SVG Botani -->
-            <svg class="w-11 h-11 text-gold opacity-90 animate-float-gentle" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.2">
-                <path d="M32 54V12M32 42C22 40 16 32 16 22C24 22 30 28 32 36M32 30C42 28 48 20 48 10C40 10 34 16 32 24" stroke-linecap="round" stroke-linejoin="round"/>
-                <circle cx="32" cy="10" r="2" fill="currentColor"/>
+            <svg class="w-11 h-11 text-gold opacity-90 animate-float-gentle" viewBox="0 0 64 64" fill="none"
+                stroke="currentColor" stroke-width="1.2">
+                <path d="M32 54V12M32 42C22 40 16 32 16 22C24 22 30 28 32 36M32 30C42 28 48 20 48 10C40 10 34 16 32 24"
+                    stroke-linecap="round" stroke-linejoin="round" />
+                <circle cx="32" cy="10" r="2" fill="currentColor" />
             </svg>
 
             <p class="uppercase tracking-[0.35em] text-[10px] sm:text-xs text-gold-light font-medium">Pawiwahan</p>
@@ -346,7 +436,8 @@
             </div>
 
             <!-- Tombol Buka Undangan -->
-            <button id="btn-open-invitation" type="button" class="mt-3 group relative inline-flex items-center gap-3 px-8 py-3.5 rounded-full bg-sage hover:bg-sage-dark text-white text-xs sm:text-sm tracking-[0.22em] uppercase transition-all duration-300 shadow-lg hover:shadow-xl hover:-translate-y-0.5 cursor-pointer">
+            <button id="btn-open-invitation" type="button"
+                class="mt-3 group relative inline-flex items-center gap-3 px-8 py-3.5 rounded-full bg-sage hover:bg-sage-dark text-white text-xs sm:text-sm tracking-[0.22em] uppercase transition-all duration-300 shadow-lg hover:shadow-xl hover:-translate-y-0.5 cursor-pointer">
                 <i class="fa-regular fa-envelope-open text-sm group-hover:scale-110 transition-transform"></i>
                 <span>Buka Undangan</span>
             </button>
@@ -356,7 +447,8 @@
     <!-- ==========================================
          TOMBOL FLOATING AUDIO TOGGLE
     =========================================== -->
-    <button id="btn-audio" type="button" aria-label="Toggle Musik Latar" class="hidden fixed top-5 right-4 sm:right-6 z-40 w-11 h-11 rounded-full glass-nav flex items-center justify-center text-charcoal hover:text-sage-dark shadow-glass transition-all duration-300 hover:scale-105 cursor-pointer">
+    <button id="btn-audio" type="button" aria-label="Toggle Musik Latar"
+        class="hidden fixed top-5 right-4 sm:right-6 z-40 w-11 h-11 rounded-full glass-nav flex items-center justify-center text-charcoal hover:text-sage-dark shadow-glass transition-all duration-300 hover:scale-105 cursor-pointer">
         <i id="audio-icon" class="fa-solid fa-music text-sm"></i>
     </button>
 
@@ -371,13 +463,15 @@
         <!-- ==========================================
              2. HERO SECTION ASIMETRIS + PARALLAX
         =========================================== -->
-        <section id="home" class="relative min-h-screen flex items-center justify-center px-5 sm:px-8 py-20 md:py-24 max-w-6xl mx-auto">
+        <section id="home"
+            class="relative min-h-screen flex items-center justify-center px-5 sm:px-8 py-20 md:py-24 max-w-6xl mx-auto">
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center w-full">
                 <!-- Kolom Kiri: Tipografi Besar Editorial -->
                 <div class="lg:col-span-7 space-y-6 text-center lg:text-left order-2 lg:order-1">
                     <div class="inline-flex items-center gap-3 justify-center lg:justify-start hero-reveal reveal-mask">
                         <span class="w-10 h-[1px] bg-gold"></span>
-                        <span class="uppercase tracking-[0.3em] text-[11px] sm:text-xs text-sage-dark font-semibold">Om Swastyastu</span>
+                        <span class="uppercase tracking-[0.3em] text-[11px] sm:text-xs text-sage-dark font-semibold">Om
+                            Swastyastu</span>
                     </div>
 
                     <h2 class="font-serif fluid-hero-title font-medium text-charcoal hero-reveal reveal-mask delay-100">
@@ -385,15 +479,20 @@
                         <span class="italic text-gold font-normal">&amp;</span> Kadek Dwi
                     </h2>
 
-                    <p class="text-sm sm:text-base text-charcoal/75 max-w-md mx-auto lg:mx-0 leading-relaxed font-light hero-reveal reveal-up delay-200">
-                        Atas asung kertha wara nugraha Ida Sang Hyang Widhi Wasa, dengan penuh kebahagiaan kami mengundang Bapak/Ibu/Saudara/i untuk hadir dan memberikan doa restu pada hari istimewa kami.
+                    <p
+                        class="text-sm sm:text-base text-charcoal/75 max-w-md mx-auto lg:mx-0 leading-relaxed font-light hero-reveal reveal-up delay-200">
+                        Atas asung kertha wara nugraha Ida Sang Hyang Widhi Wasa, dengan penuh kebahagiaan kami
+                        mengundang Bapak/Ibu/Saudara/i untuk hadir dan memberikan doa restu pada hari istimewa kami.
                     </p>
 
-                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2 hero-reveal reveal-up delay-300">
-                        <div class="px-6 py-2.5 rounded-full border border-gold/55 bg-white/75 text-xs tracking-[0.22em] uppercase text-charcoal font-medium shadow-sm">
-                            8 . 01 . 2027
+                    <div
+                        class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2 hero-reveal reveal-up delay-300">
+                        <div
+                            class="px-6 py-2.5 rounded-full border border-gold/55 bg-white/75 text-xs tracking-[0.22em] uppercase text-charcoal font-medium shadow-sm">
+                            7 . 01 . 2027
                         </div>
-                        <div class="text-xs tracking-[0.18em] uppercase text-sage-dark font-semibold flex items-center gap-2">
+                        <div
+                            class="text-xs tracking-[0.18em] uppercase text-sage-dark font-semibold flex items-center gap-2">
                             <i class="fa-solid fa-location-dot text-gold"></i>
                             Jembrana, Bali
                         </div>
@@ -403,20 +502,23 @@
                 <!-- Kolom Kanan: Foto Arched Editorial + Parallax -->
                 <div class="lg:col-span-5 order-1 lg:order-2 flex justify-center hero-reveal reveal-scale delay-200">
                     <div class="relative w-full max-w-[290px] sm:max-w-sm">
-                        <div class="absolute -inset-3 border border-gold/45 rounded-t-full rounded-b-3xl translate-x-2.5 translate-y-2.5 pointer-events-none"></div>
-                        <div class="relative overflow-hidden rounded-t-full rounded-b-3xl shadow-editorial aspect-[3/4] bg-warmsand">
-                            <img id="hero-parallax-img"
-                                 src="Images/image1.png"
-                                 onerror="this.src='https://placehold.co/600x800/7C9473/F8F9F6?text=Aprilia+%26+Kadek+Dwi'"
-                                 alt="Aprilia & Kadek Dwi"
-                                 class="w-full h-[112%] object-cover -mt-[6%] will-change-transform transition-transform duration-150 ease-out">
+                        <div
+                            class="absolute -inset-3 border border-gold/45 rounded-t-full rounded-b-3xl translate-x-2.5 translate-y-2.5 pointer-events-none">
+                        </div>
+                        <div
+                            class="relative overflow-hidden rounded-t-full rounded-b-3xl shadow-editorial aspect-[3/4] bg-warmsand">
+                            <img id="hero-parallax-img" src="Images/image1.png"
+                                onerror="this.src='https://placehold.co/600x800/7C9473/F8F9F6?text=Aprilia+%26+Kadek+Dwi'"
+                                alt="Aprilia & Kadek Dwi"
+                                class="w-full h-[112%] object-cover -mt-[6%] will-change-transform transition-transform duration-150 ease-out">
                         </div>
                     </div>
                 </div>
             </div>
 
             <!-- Indikator Scroll Down Halus -->
-            <a href="#countdown" aria-label="Gulir ke bawah" class="hidden md:flex flex-col items-center gap-2 absolute bottom-8 left-1/2 -translate-x-1/2 text-gold-dark hover:text-sage-dark transition-colors animate-float-gentle">
+            <a href="#countdown" aria-label="Gulir ke bawah"
+                class="hidden md:flex flex-col items-center gap-2 absolute bottom-8 left-1/2 -translate-x-1/2 text-gold-dark hover:text-sage-dark transition-colors animate-float-gentle">
                 <span class="text-[10px] tracking-[0.35em] uppercase">Scroll</span>
                 <div class="w-[1px] h-10 bg-gradient-to-b from-gold to-transparent"></div>
             </a>
@@ -433,21 +535,33 @@
                 </div>
 
                 <div class="grid grid-cols-2 sm:grid-cols-4 gap-3.5 sm:gap-6 max-w-2xl mx-auto">
-                    <div class="p-5 sm:p-6 rounded-2xl border border-gold/25 bg-white/5 backdrop-blur-sm reveal-scale delay-100 hover:border-gold/55 transition-colors">
-                        <span id="cd-days" class="block font-serif text-4xl sm:text-5xl text-gold-light font-semibold">00</span>
-                        <span class="text-[10px] sm:text-[11px] uppercase tracking-[0.22em] text-offwhite/70 mt-1 block">Hari</span>
+                    <div
+                        class="p-5 sm:p-6 rounded-2xl border border-gold/25 bg-white/5 backdrop-blur-sm reveal-scale delay-100 hover:border-gold/55 transition-colors">
+                        <span id="cd-days"
+                            class="block font-serif text-4xl sm:text-5xl text-gold-light font-semibold">00</span>
+                        <span
+                            class="text-[10px] sm:text-[11px] uppercase tracking-[0.22em] text-offwhite/70 mt-1 block">Hari</span>
                     </div>
-                    <div class="p-5 sm:p-6 rounded-2xl border border-gold/25 bg-white/5 backdrop-blur-sm reveal-scale delay-200 hover:border-gold/55 transition-colors">
-                        <span id="cd-hours" class="block font-serif text-4xl sm:text-5xl text-gold-light font-semibold">00</span>
-                        <span class="text-[10px] sm:text-[11px] uppercase tracking-[0.22em] text-offwhite/70 mt-1 block">Jam</span>
+                    <div
+                        class="p-5 sm:p-6 rounded-2xl border border-gold/25 bg-white/5 backdrop-blur-sm reveal-scale delay-200 hover:border-gold/55 transition-colors">
+                        <span id="cd-hours"
+                            class="block font-serif text-4xl sm:text-5xl text-gold-light font-semibold">00</span>
+                        <span
+                            class="text-[10px] sm:text-[11px] uppercase tracking-[0.22em] text-offwhite/70 mt-1 block">Jam</span>
                     </div>
-                    <div class="p-5 sm:p-6 rounded-2xl border border-gold/25 bg-white/5 backdrop-blur-sm reveal-scale delay-300 hover:border-gold/55 transition-colors">
-                        <span id="cd-minutes" class="block font-serif text-4xl sm:text-5xl text-gold-light font-semibold">00</span>
-                        <span class="text-[10px] sm:text-[11px] uppercase tracking-[0.22em] text-offwhite/70 mt-1 block">Menit</span>
+                    <div
+                        class="p-5 sm:p-6 rounded-2xl border border-gold/25 bg-white/5 backdrop-blur-sm reveal-scale delay-300 hover:border-gold/55 transition-colors">
+                        <span id="cd-minutes"
+                            class="block font-serif text-4xl sm:text-5xl text-gold-light font-semibold">00</span>
+                        <span
+                            class="text-[10px] sm:text-[11px] uppercase tracking-[0.22em] text-offwhite/70 mt-1 block">Menit</span>
                     </div>
-                    <div class="p-5 sm:p-6 rounded-2xl border border-gold/25 bg-white/5 backdrop-blur-sm reveal-scale delay-400 hover:border-gold/55 transition-colors">
-                        <span id="cd-seconds" class="block font-serif text-4xl sm:text-5xl text-gold-light font-semibold">00</span>
-                        <span class="text-[10px] sm:text-[11px] uppercase tracking-[0.22em] text-offwhite/70 mt-1 block">Detik</span>
+                    <div
+                        class="p-5 sm:p-6 rounded-2xl border border-gold/25 bg-white/5 backdrop-blur-sm reveal-scale delay-400 hover:border-gold/55 transition-colors">
+                        <span id="cd-seconds"
+                            class="block font-serif text-4xl sm:text-5xl text-gold-light font-semibold">00</span>
+                        <span
+                            class="text-[10px] sm:text-[11px] uppercase tracking-[0.22em] text-offwhite/70 mt-1 block">Detik</span>
                     </div>
                 </div>
             </div>
@@ -458,12 +572,17 @@
         =========================================== -->
         <section class="px-5 sm:px-8 py-20 max-w-3xl mx-auto text-center">
             <div class="relative p-8 sm:p-14 border border-gold/40 rounded-3xl bg-white/80 shadow-editorial reveal-up">
-                <svg class="w-10 h-10 mx-auto text-sage mb-6 animate-float-gentle" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.3">
-                    <path d="M32 56V14M32 44C20 42 14 33 14 22C23 22 29 29 32 38M32 32C44 30 50 21 50 10C41 10 35 17 32 26" stroke-linecap="round"/>
+                <svg class="w-10 h-10 mx-auto text-sage mb-6 animate-float-gentle" viewBox="0 0 64 64" fill="none"
+                    stroke="currentColor" stroke-width="1.3">
+                    <path
+                        d="M32 56V14M32 44C20 42 14 33 14 22C23 22 29 29 32 38M32 32C44 30 50 21 50 10C41 10 35 17 32 26"
+                        stroke-linecap="round" />
                 </svg>
 
-                <blockquote class="font-serif italic text-xl sm:text-2xl md:text-[1.75rem] text-charcoal leading-relaxed opacity-100">
-                    "Dalam ikatan yang suci, semoga kasih senantiasa tumbuh, keharmonisan selalu terjaga, dan perjalanan kehidupan bersama dipenuhi kedamaian serta kebahagiaan."
+                <blockquote
+                    class="font-serif italic text-xl sm:text-2xl md:text-[1.75rem] text-charcoal leading-relaxed opacity-100">
+                    "Dalam ikatan yang suci, semoga kasih senantiasa tumbuh, keharmonisan selalu terjaga, dan perjalanan
+                    kehidupan bersama dipenuhi kedamaian serta kebahagiaan."
                 </blockquote>
 
                 <div class="editorial-line w-24 mx-auto my-6"></div>
@@ -484,10 +603,13 @@
                 <!-- Mempelai Wanita -->
                 <div class="flex flex-col items-center text-center space-y-5 reveal-left">
                     <div class="relative w-60 h-[19rem] sm:w-72 sm:h-96 group">
-                        <div class="absolute inset-0 border border-gold/55 rounded-full -translate-x-3 translate-y-3 transition-transform duration-500 group-hover:-translate-x-1.5 group-hover:translate-y-1.5"></div>
+                        <div
+                            class="absolute inset-0 border border-gold/55 rounded-full -translate-x-3 translate-y-3 transition-transform duration-500 group-hover:-translate-x-1.5 group-hover:translate-y-1.5">
+                        </div>
                         <img src="Images/istri.png"
-                             onerror="this.src='https://placehold.co/400x500/C8B08A/1F2421?text=Aprilia'"
-                             alt="Putu Aprilia" class="relative w-full h-full object-cover rounded-full shadow-editorial transition-transform duration-700 group-hover:scale-[1.03]">
+                            onerror="this.src='https://placehold.co/400x500/C8B08A/1F2421?text=Aprilia'"
+                            alt="Putu Aprilia"
+                            class="relative w-full h-full object-cover rounded-full shadow-editorial transition-transform duration-700 group-hover:scale-[1.03]">
                     </div>
                     <div class="space-y-1.5 pt-2">
                         <h4 class="font-serif text-3xl sm:text-4xl text-charcoal font-medium">Putu Aprilia</h4>
@@ -496,7 +618,8 @@
                             Bapak Drs. Budi Santoso <br> &amp; Ibu Hj. Dewi Ratna
                         </p> -->
                     </div>
-                    <a href="https://instagram.com" target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-5 py-2 rounded-full border border-sage/45 text-sage-dark hover:bg-sage hover:text-white text-xs tracking-wider transition-all duration-300">
+                    <a href="https://instagram.com" target="_blank" rel="noopener"
+                        class="inline-flex items-center gap-2 px-5 py-2 rounded-full border border-sage/45 text-sage-dark hover:bg-sage hover:text-white text-xs tracking-wider transition-all duration-300">
                         <i class="fa-brands fa-instagram"></i>
                         <span>@aprilia</span>
                     </a>
@@ -505,10 +628,13 @@
                 <!-- Mempelai Pria -->
                 <div class="flex flex-col items-center text-center space-y-5 md:mt-20 reveal-right delay-200">
                     <div class="relative w-60 h-[19rem] sm:w-72 sm:h-96 group">
-                        <div class="absolute inset-0 border border-gold/55 rounded-full translate-x-3 translate-y-3 transition-transform duration-500 group-hover:translate-x-1.5 group-hover:translate-y-1.5"></div>
+                        <div
+                            class="absolute inset-0 border border-gold/55 rounded-full translate-x-3 translate-y-3 transition-transform duration-500 group-hover:translate-x-1.5 group-hover:translate-y-1.5">
+                        </div>
                         <img src="Images/duta.png"
-                             onerror="this.src='https://placehold.co/400x500/7C9473/F8F9F6?text=Kadek+Dwi'"
-                             alt="Kadek Dwi" class="relative w-full h-full object-cover rounded-full shadow-editorial transition-transform duration-700 group-hover:scale-[1.03]">
+                            onerror="this.src='https://placehold.co/400x500/7C9473/F8F9F6?text=Kadek+Dwi'"
+                            alt="Kadek Dwi"
+                            class="relative w-full h-full object-cover rounded-full shadow-editorial transition-transform duration-700 group-hover:scale-[1.03]">
                     </div>
                     <div class="space-y-1.5 pt-2">
                         <h4 class="font-serif text-3xl sm:text-4xl text-charcoal font-medium">Kadek Dwi</h4>
@@ -517,7 +643,8 @@
                             Bapak Tut Bi <br> &amp; Ibu Bintang
                         </p> -->
                     </div>
-                    <a href="https://instagram.com" target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-5 py-2 rounded-full border border-sage/45 text-sage-dark hover:bg-sage hover:text-white text-xs tracking-wider transition-all duration-300">
+                    <a href="https://instagram.com" target="_blank" rel="noopener"
+                        class="inline-flex items-center gap-2 px-5 py-2 rounded-full border border-sage/45 text-sage-dark hover:bg-sage hover:text-white text-xs tracking-wider transition-all duration-300">
                         <i class="fa-brands fa-instagram"></i>
                         <span>@kadekdwi</span>
                     </a>
@@ -533,22 +660,28 @@
                 <p class="uppercase tracking-[0.3em] text-xs text-sage-dark font-semibold reveal-up">Doa dan Harapan</p>
                 <h3 class="font-serif fluid-section-title text-charcoal reveal-mask delay-100">Makna Hari Istimewa</h3>
                 <p class="text-sm text-charcoal/70 max-w-2xl mx-auto leading-relaxed reveal-up delay-200">
-                    Sebuah awal baru untuk membangun kehidupan bersama yang dilandasi cinta, saling menghormati, dan keharmonisan.
+                    Sebuah awal baru untuk membangun kehidupan bersama yang dilandasi cinta, saling menghormati, dan
+                    keharmonisan.
                 </p>
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-                <div class="p-7 sm:p-8 rounded-2xl bg-white/85 border border-gold/25 shadow-sm text-center reveal-up delay-100">
-                    <div class="w-12 h-12 mx-auto mb-5 rounded-full bg-sage/15 flex items-center justify-center text-sage-dark">
+                <div
+                    class="p-7 sm:p-8 rounded-2xl bg-white/85 border border-gold/25 shadow-sm text-center reveal-up delay-100">
+                    <div
+                        class="w-12 h-12 mx-auto mb-5 rounded-full bg-sage/15 flex items-center justify-center text-sage-dark">
                         <i class="fa-solid fa-heart text-lg"></i>
                     </div>
                     <h4 class="font-serif text-2xl text-charcoal mb-3">Kasih dan Kesetiaan</h4>
                     <p class="text-sm text-charcoal/75 leading-relaxed font-light">
-                        Semoga kasih dan kesetiaan selalu menjadi dasar dalam menjalani setiap langkah kehidupan bersama.
+                        Semoga kasih dan kesetiaan selalu menjadi dasar dalam menjalani setiap langkah kehidupan
+                        bersama.
                     </p>
                 </div>
-                <div class="p-7 sm:p-8 rounded-2xl bg-white/85 border border-gold/25 shadow-sm text-center reveal-up delay-200">
-                    <div class="w-12 h-12 mx-auto mb-5 rounded-full bg-gold/15 flex items-center justify-center text-gold-dark">
+                <div
+                    class="p-7 sm:p-8 rounded-2xl bg-white/85 border border-gold/25 shadow-sm text-center reveal-up delay-200">
+                    <div
+                        class="w-12 h-12 mx-auto mb-5 rounded-full bg-gold/15 flex items-center justify-center text-gold-dark">
                         <i class="fa-solid fa-hands-holding-circle text-lg"></i>
                     </div>
                     <h4 class="font-serif text-2xl text-charcoal mb-3">Restu Keluarga</h4>
@@ -556,13 +689,16 @@
                         Dukungan dan doa keluarga menjadi anugerah berharga dalam mengawali kehidupan rumah tangga.
                     </p>
                 </div>
-                <div class="p-7 sm:p-8 rounded-2xl bg-white/85 border border-gold/25 shadow-sm text-center reveal-up delay-300">
-                    <div class="w-12 h-12 mx-auto mb-5 rounded-full bg-sage/15 flex items-center justify-center text-sage-dark">
+                <div
+                    class="p-7 sm:p-8 rounded-2xl bg-white/85 border border-gold/25 shadow-sm text-center reveal-up delay-300">
+                    <div
+                        class="w-12 h-12 mx-auto mb-5 rounded-full bg-sage/15 flex items-center justify-center text-sage-dark">
                         <i class="fa-solid fa-leaf text-lg"></i>
                     </div>
                     <h4 class="font-serif text-2xl text-charcoal mb-3">Harmoni Kehidupan</h4>
                     <p class="text-sm text-charcoal/75 leading-relaxed font-light">
-                        Semoga kehidupan yang dibangun bersama senantiasa dipenuhi kedamaian, kebijaksanaan, dan kebahagiaan.
+                        Semoga kehidupan yang dibangun bersama senantiasa dipenuhi kedamaian, kebijaksanaan, dan
+                        kebahagiaan.
                     </p>
                 </div>
             </div>
@@ -574,56 +710,71 @@
         <section id="event" class="px-5 sm:px-8 py-20 bg-warmsand/70 border-y border-gold/20">
             <div class="max-w-5xl mx-auto">
                 <div class="text-center space-y-2 mb-14">
-                    <p class="uppercase tracking-[0.3em] text-xs text-sage-dark font-semibold reveal-up">Save The Date</p>
+                    <p class="uppercase tracking-[0.3em] text-xs text-sage-dark font-semibold reveal-up">Save The Date
+                    </p>
                     <h3 class="font-serif fluid-section-title text-charcoal reveal-mask delay-100">Rangkaian Acara</h3>
                 </div>
 
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
                     <!-- Kartu Upacara Pawiwahan -->
-                    <div class="p-8 sm:p-10 rounded-3xl bg-white border border-gold/30 shadow-editorial text-center flex flex-col justify-between space-y-6 hover:-translate-y-1.5 transition-transform duration-500 reveal-up delay-100">
+                    <div
+                        class="p-8 sm:p-10 rounded-3xl bg-white border border-gold/30 shadow-editorial text-center flex flex-col justify-between space-y-6 hover:-translate-y-1.5 transition-transform duration-500 reveal-up delay-100">
                         <div class="space-y-4">
-                            <div class="w-14 h-14 mx-auto rounded-full bg-sage/15 flex items-center justify-center text-sage-dark">
+                            <div
+                                class="w-14 h-14 mx-auto rounded-full bg-sage/15 flex items-center justify-center text-sage-dark">
                                 <i class="fa-solid fa-ring text-xl"></i>
                             </div>
                             <h4 class="font-serif text-3xl text-charcoal">Upacara Pawiwahan</h4>
                             <div class="editorial-line w-20 mx-auto"></div>
-                            <p class="text-sm font-semibold tracking-wider uppercase text-gold-dark">Jumat, 8 Januari 2027</p>
-                            <p class="text-sm text-charcoal/80"><i class="fa-regular fa-clock mr-1.5 text-sage"></i> 08.00 – 10.00 WITA</p>
+                            <p class="text-sm font-semibold tracking-wider uppercase text-gold-dark">Kamis, 7 Januari
+                                2027</p>
+                            <p class="text-sm text-charcoal/80"><i class="fa-regular fa-clock mr-1.5 text-sage"></i>
+                                16.00 – 21.00 WITA</p>
                             <p class="text-sm text-charcoal/75 leading-relaxed pt-2">
                                 <strong class="block text-charcoal font-medium">Mendoyo Dauh Tukad</strong>
                                 <!-- Jl. Raya Sanggingan No. 88, Ubud, Gianyar, Bali -->
                             </p>
                         </div>
                         <div class="flex flex-col sm:flex-row gap-3 justify-center pt-2">
-                            <button type="button" onclick="downloadICS('Upacara Pawiwahan Aprilia & Kadek Dwi', '20270308T000000Z', '20270308T020000Z', 'Mendoyo Dauh Tukad, Bali')" class="px-5 py-3 rounded-full bg-charcoal hover:bg-sage text-white text-xs tracking-wider uppercase transition-colors cursor-pointer">
+                            <button type="button"
+                                onclick="downloadICS('Upacara Pawiwahan Aprilia & Kadek Dwi', '20270107T160000Z', '20270107T210000Z', 'Mendoyo Dauh Tukad, Bali')"
+                                class="px-5 py-3 rounded-full bg-charcoal hover:bg-sage text-white text-xs tracking-wider uppercase transition-colors cursor-pointer">
                                 <i class="fa-regular fa-calendar-plus mr-1.5"></i> Simpan Kalender
                             </button>
-                            <a href="https://maps.app.goo.gl/xhptvmqqWNePnawU7" target="_blank" rel="noopener" class="px-5 py-3 rounded-full border border-charcoal/30 hover:border-sage text-charcoal hover:text-sage-dark text-xs tracking-wider uppercase transition-colors">
+                            <a href="https://maps.app.goo.gl/xhptvmqqWNePnawU7" target="_blank" rel="noopener"
+                                class="px-5 py-3 rounded-full border border-charcoal/30 hover:border-sage text-charcoal hover:text-sage-dark text-xs tracking-wider uppercase transition-colors">
                                 <i class="fa-solid fa-location-dot mr-1.5"></i> Buka Maps
                             </a>
                         </div>
                     </div>
 
                     <!-- Kartu Resepsi -->
-                    <div class="p-8 sm:p-10 rounded-3xl bg-white border border-gold/30 shadow-editorial text-center flex flex-col justify-between space-y-6 hover:-translate-y-1.5 transition-transform duration-500 reveal-up delay-300">
+                    <div
+                        class="p-8 sm:p-10 rounded-3xl bg-white border border-gold/30 shadow-editorial text-center flex flex-col justify-between space-y-6 hover:-translate-y-1.5 transition-transform duration-500 reveal-up delay-300">
                         <div class="space-y-4">
-                            <div class="w-14 h-14 mx-auto rounded-full bg-gold/15 flex items-center justify-center text-gold-dark">
+                            <div
+                                class="w-14 h-14 mx-auto rounded-full bg-gold/15 flex items-center justify-center text-gold-dark">
                                 <i class="fa-solid fa-champagne-glasses text-xl"></i>
                             </div>
                             <h4 class="font-serif text-3xl text-charcoal">Resepsi Pernikahan</h4>
                             <div class="editorial-line w-20 mx-auto"></div>
-                            <p class="text-sm font-semibold tracking-wider uppercase text-gold-dark">Kamis, 7 Januari 2027</p>
-                            <p class="text-sm text-charcoal/80"><i class="fa-regular fa-clock mr-1.5 text-sage"></i> 16.00 – 21.00 WITA</p>
+                            <p class="text-sm font-semibold tracking-wider uppercase text-gold-dark">Kamis, 7 Januari
+                                2027</p>
+                            <p class="text-sm text-charcoal/80"><i class="fa-regular fa-clock mr-1.5 text-sage"></i>
+                                16.00 – 21.00 WITA</p>
                             <p class="text-sm text-charcoal/75 leading-relaxed pt-2">
                                 <strong class="block text-charcoal font-medium">Mendoyo Dauh Tukad</strong>
                                 <!-- Jl. Raya Sanggingan No. 88, Ubud, Gianyar, Bali -->
                             </p>
                         </div>
                         <div class="flex flex-col sm:flex-row gap-3 justify-center pt-2">
-                            <button type="button" onclick="downloadICS('Resepsi Pawiwahan Putu Aprilia & Kadek Dwi', '20270308T080000Z', '20270308T130000Z', 'Mendoyo Dauh Tukad, Bali')" class="px-5 py-3 rounded-full bg-charcoal hover:bg-sage text-white text-xs tracking-wider uppercase transition-colors cursor-pointer">
+                            <button type="button"
+                                onclick="downloadICS('Resepsi Pawiwahan Putu Aprilia & Kadek Dwi', '20270308T080000Z', '20270308T130000Z', 'Mendoyo Dauh Tukad, Bali')"
+                                class="px-5 py-3 rounded-full bg-charcoal hover:bg-sage text-white text-xs tracking-wider uppercase transition-colors cursor-pointer">
                                 <i class="fa-regular fa-calendar-plus mr-1.5"></i> Simpan Kalender
                             </button>
-                            <a href="https://maps.app.goo.gl/xhptvmqqWNePnawU7" target="_blank" rel="noopener" class="px-5 py-3 rounded-full border border-charcoal/30 hover:border-sage text-charcoal hover:text-sage-dark text-xs tracking-wider uppercase transition-colors">
+                            <a href="https://maps.app.goo.gl/xhptvmqqWNePnawU7" target="_blank" rel="noopener"
+                                class="px-5 py-3 rounded-full border border-charcoal/30 hover:border-sage text-charcoal hover:text-sage-dark text-xs tracking-wider uppercase transition-colors">
                                 <i class="fa-solid fa-location-dot mr-1.5"></i> Buka Maps
                             </a>
                         </div>
@@ -642,113 +793,213 @@
             </div>
 
             <div class="grid grid-cols-2 md:grid-cols-4 gap-3 sm:gap-5">
-                <div class="gallery-item col-span-2 row-span-2 relative overflow-hidden rounded-2xl cursor-pointer group reveal-scale delay-100" data-index="0">
+                <div class="gallery-item col-span-2 row-span-2 relative overflow-hidden rounded-2xl cursor-pointer group reveal-scale delay-100"
+                    data-index="0">
                     <img src="Images/image4.png"
-                         onerror="this.src='https://placehold.co/800x800/7C9473/F8F9F6?text=Moment+1'"
-                         alt="Momen Bahagia 1" class="w-full h-full object-cover aspect-square group-hover:scale-105 transition-transform duration-700 ease-out">
-                    <div class="absolute inset-0 bg-gradient-to-t from-charcoal/55 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end justify-end p-4">
-                        <span class="w-10 h-10 rounded-full bg-white/85 text-charcoal flex items-center justify-center shadow"><i class="fa-solid fa-expand text-sm"></i></span>
+                        onerror="this.src='https://placehold.co/800x800/7C9473/F8F9F6?text=Moment+1'"
+                        alt="Momen Bahagia 1"
+                        class="w-full h-full object-cover aspect-square group-hover:scale-105 transition-transform duration-700 ease-out">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-charcoal/55 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end justify-end p-4">
+                        <span
+                            class="w-10 h-10 rounded-full bg-white/85 text-charcoal flex items-center justify-center shadow"><i
+                                class="fa-solid fa-expand text-sm"></i></span>
                     </div>
                 </div>
-                <div class="gallery-item relative overflow-hidden rounded-2xl cursor-pointer group reveal-scale delay-200" data-index="1">
+                <div class="gallery-item relative overflow-hidden rounded-2xl cursor-pointer group reveal-scale delay-200"
+                    data-index="1">
                     <img src="Images/image5.png"
-                         onerror="this.src='https://placehold.co/400x400/C8B08A/1F2421?text=Moment+2'"
-                         alt="Momen Bahagia 2" class="w-full h-full object-cover aspect-square group-hover:scale-105 transition-transform duration-700 ease-out">
-                    <div class="absolute inset-0 bg-gradient-to-t from-charcoal/55 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end justify-end p-3">
-                        <span class="w-9 h-9 rounded-full bg-white/85 text-charcoal flex items-center justify-center shadow"><i class="fa-solid fa-expand text-xs"></i></span>
+                        onerror="this.src='https://placehold.co/400x400/C8B08A/1F2421?text=Moment+2'"
+                        alt="Momen Bahagia 2"
+                        class="w-full h-full object-cover aspect-square group-hover:scale-105 transition-transform duration-700 ease-out">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-charcoal/55 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end justify-end p-3">
+                        <span
+                            class="w-9 h-9 rounded-full bg-white/85 text-charcoal flex items-center justify-center shadow"><i
+                                class="fa-solid fa-expand text-xs"></i></span>
                     </div>
                 </div>
-                <div class="gallery-item relative overflow-hidden rounded-2xl cursor-pointer group reveal-scale delay-300" data-index="2">
+                <div class="gallery-item relative overflow-hidden rounded-2xl cursor-pointer group reveal-scale delay-300"
+                    data-index="2">
                     <img src="Images/cicin.png"
-                         onerror="this.src='https://placehold.co/400x400/1F2421/F8F9F6?text=Moment+3'"
-                         alt="Momen Bahagia 3" class="w-full h-full object-cover aspect-square group-hover:scale-105 transition-transform duration-700 ease-out">
-                    <div class="absolute inset-0 bg-gradient-to-t from-charcoal/55 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end justify-end p-3">
-                        <span class="w-9 h-9 rounded-full bg-white/85 text-charcoal flex items-center justify-center shadow"><i class="fa-solid fa-expand text-xs"></i></span>
+                        onerror="this.src='https://placehold.co/400x400/1F2421/F8F9F6?text=Moment+3'"
+                        alt="Momen Bahagia 3"
+                        class="w-full h-full object-cover aspect-square group-hover:scale-105 transition-transform duration-700 ease-out">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-charcoal/55 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end justify-end p-3">
+                        <span
+                            class="w-9 h-9 rounded-full bg-white/85 text-charcoal flex items-center justify-center shadow"><i
+                                class="fa-solid fa-expand text-xs"></i></span>
                     </div>
                 </div>
-                <div class="gallery-item relative overflow-hidden rounded-2xl cursor-pointer group reveal-scale delay-400" data-index="3">
+                <div class="gallery-item relative overflow-hidden rounded-2xl cursor-pointer group reveal-scale delay-400"
+                    data-index="3">
                     <img src="Images/image7.png"
-                         onerror="this.src='https://placehold.co/400x400/7C9473/F8F9F6?text=Moment+4'"
-                         alt="Momen Bahagia 4" class="w-full h-full object-cover aspect-square group-hover:scale-105 transition-transform duration-700 ease-out">
-                    <div class="absolute inset-0 bg-gradient-to-t from-charcoal/55 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end justify-end p-3">
-                        <span class="w-9 h-9 rounded-full bg-white/85 text-charcoal flex items-center justify-center shadow"><i class="fa-solid fa-expand text-xs"></i></span>
+                        onerror="this.src='https://placehold.co/400x400/7C9473/F8F9F6?text=Moment+4'"
+                        alt="Momen Bahagia 4"
+                        class="w-full h-full object-cover aspect-square group-hover:scale-105 transition-transform duration-700 ease-out">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-charcoal/55 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end justify-end p-3">
+                        <span
+                            class="w-9 h-9 rounded-full bg-white/85 text-charcoal flex items-center justify-center shadow"><i
+                                class="fa-solid fa-expand text-xs"></i></span>
                     </div>
                 </div>
-                <div class="gallery-item relative overflow-hidden rounded-2xl cursor-pointer group reveal-scale delay-500" data-index="4">
+                <div class="gallery-item relative overflow-hidden rounded-2xl cursor-pointer group reveal-scale delay-500"
+                    data-index="4">
                     <img src="Images/image8.png"
-                         onerror="this.src='https://placehold.co/400x400/C8B08A/1F2421?text=Moment+5'"
-                         alt="Momen Bahagia 5" class="w-full h-full object-cover aspect-square group-hover:scale-105 transition-transform duration-700 ease-out">
-                    <div class="absolute inset-0 bg-gradient-to-t from-charcoal/55 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end justify-end p-3">
-                        <span class="w-9 h-9 rounded-full bg-white/85 text-charcoal flex items-center justify-center shadow"><i class="fa-solid fa-expand text-xs"></i></span>
+                        onerror="this.src='https://placehold.co/400x400/C8B08A/1F2421?text=Moment+5'"
+                        alt="Momen Bahagia 5"
+                        class="w-full h-full object-cover aspect-square group-hover:scale-105 transition-transform duration-700 ease-out">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-charcoal/55 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end justify-end p-3">
+                        <span
+                            class="w-9 h-9 rounded-full bg-white/85 text-charcoal flex items-center justify-center shadow"><i
+                                class="fa-solid fa-expand text-xs"></i></span>
                     </div>
                 </div>
             </div>
         </section>
 
         <!-- Lightbox Modal dengan Next/Prev -->
-        <div id="lightbox" class="fixed inset-0 z-50 bg-charcoal/92 backdrop-blur-md flex items-center justify-center p-4" onclick="closeLightbox()">
-            <button type="button" onclick="closeLightbox()" class="absolute top-5 right-5 w-11 h-11 rounded-full bg-white/10 hover:bg-white/20 text-white text-xl flex items-center justify-center transition-colors cursor-pointer" aria-label="Tutup">
+        <div id="lightbox"
+            class="fixed inset-0 z-50 bg-charcoal/92 backdrop-blur-md flex items-center justify-center p-4"
+            onclick="closeLightbox()">
+            <button type="button" onclick="closeLightbox()"
+                class="absolute top-5 right-5 w-11 h-11 rounded-full bg-white/10 hover:bg-white/20 text-white text-xl flex items-center justify-center transition-colors cursor-pointer"
+                aria-label="Tutup">
                 <i class="fa-solid fa-xmark"></i>
             </button>
-            <button type="button" onclick="event.stopPropagation(); navigateLightbox(-1)" class="absolute left-3 sm:left-6 w-11 h-11 rounded-full bg-white/10 hover:bg-white/25 text-white flex items-center justify-center transition-colors cursor-pointer" aria-label="Sebelumnya">
+            <button type="button" onclick="event.stopPropagation(); navigateLightbox(-1)"
+                class="absolute left-3 sm:left-6 w-11 h-11 rounded-full bg-white/10 hover:bg-white/25 text-white flex items-center justify-center transition-colors cursor-pointer"
+                aria-label="Sebelumnya">
                 <i class="fa-solid fa-chevron-left"></i>
             </button>
-            <img id="lightbox-img" src="" alt="Preview Foto" class="max-w-[90vw] max-h-[82vh] rounded-2xl shadow-2xl object-contain" onclick="event.stopPropagation()">
-            <button type="button" onclick="event.stopPropagation(); navigateLightbox(1)" class="absolute right-3 sm:right-6 w-11 h-11 rounded-full bg-white/10 hover:bg-white/25 text-white flex items-center justify-center transition-colors cursor-pointer" aria-label="Berikutnya">
+            <img id="lightbox-img" src="" alt="Preview Foto"
+                class="max-w-[90vw] max-h-[82vh] rounded-2xl shadow-2xl object-contain"
+                onclick="event.stopPropagation()">
+            <button type="button" onclick="event.stopPropagation(); navigateLightbox(1)"
+                class="absolute right-3 sm:right-6 w-11 h-11 rounded-full bg-white/10 hover:bg-white/25 text-white flex items-center justify-center transition-colors cursor-pointer"
+                aria-label="Berikutnya">
                 <i class="fa-solid fa-chevron-right"></i>
             </button>
-            <div id="lightbox-counter" class="absolute bottom-5 left-1/2 -translate-x-1/2 text-xs tracking-[0.25em] text-offwhite/80">1 / 5</div>
+            <div id="lightbox-counter"
+                class="absolute bottom-5 left-1/2 -translate-x-1/2 text-xs tracking-[0.25em] text-offwhite/80">1 / 5
+            </div>
         </div>
 
-        <!-- ==========================================
-             9. WEDDING GIFT / AMPLOP DIGITAL
-        =========================================== -->
-        <section id="gift" class="px-5 sm:px-8 py-20 bg-warmsand/60 border-t border-gold/20">
-            <div class="max-w-3xl mx-auto text-center space-y-10">
-                <div class="space-y-3">
-                    <p class="uppercase tracking-[0.3em] text-xs text-sage-dark font-semibold reveal-up">Wedding Gift</p>
-                    <h3 class="font-serif fluid-section-title text-charcoal reveal-mask delay-100">Tanda Kasih</h3>
-                    <p class="text-sm text-charcoal/75 max-w-lg mx-auto font-light leading-relaxed reveal-up delay-200">
-                        Doa restu Anda merupakan karunia terindah bagi kami. Namun jika Anda ingin memberikan tanda kasih, dapat melalui rekening berikut:
+        <section id="location"
+            class="px-5 sm:px-8 py-20 bg-charcoal text-offwhite relative overflow-hidden border-t border-gold/20">
+            <!-- Aksen Glow Halus -->
+            <div
+                class="pointer-events-none absolute -top-24 left-1/2 -translate-x-1/2 w-[520px] h-[260px] rounded-full bg-sage/15 blur-3xl">
+            </div>
+
+            <div class="relative z-10 max-w-5xl mx-auto">
+                <div class="text-center space-y-2 mb-12">
+                    <p class="uppercase tracking-[0.3em] text-xs text-gold-light font-semibold reveal-up">Lokasi Acara
+                    </p>
+                    <h3 class="font-serif fluid-section-title text-offwhite reveal-mask delay-100">Petunjuk Arah</h3>
+                    <p class="text-sm text-offwhite/70 max-w-xl mx-auto reveal-up delay-200">
+                        Bertempat di suasana asri Mendoyo Dauh Tukad, Jembrana, Bali.
                     </p>
                 </div>
 
-                <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                    <!-- Bank Card 1 -->
-                    <div class="luxury-card p-7 rounded-3xl bg-charcoal text-offwhite shadow-editorial text-left space-y-4 reveal-left delay-100 hover:-translate-y-1 transition-transform duration-300">
-                        <div class="flex justify-between items-center">
-                            <span class="font-serif text-2xl tracking-wider text-gold-light">Bank BCA</span>
-                            <i class="fa-regular fa-credit-card text-gold/80 text-lg"></i>
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                    <!-- Bingkai Peta Melengkung (Arch) -->
+                    <div class="lg:col-span-7 relative reveal-left">
+                        <div
+                            class="absolute -inset-3 border border-gold/35 rounded-t-[3rem] rounded-b-3xl translate-x-2 translate-y-2 pointer-events-none hidden sm:block">
                         </div>
-                        <p class="text-xl tracking-[0.18em] font-medium">8271 0934 5612</p>
-                        <div class="flex justify-between items-end pt-3">
-                            <div>
-                                <p class="text-[10px] uppercase tracking-widest text-offwhite/50">Atas Nama</p>
-                                <p class="text-sm font-medium">Raka Pratama</p>
+
+                        <div
+                            class="relative overflow-hidden rounded-t-[3rem] rounded-b-3xl bg-white/5 shadow-2xl border border-gold/30 backdrop-blur-sm">
+                            <!-- Header Floating Bar di Atas Peta -->
+                            <div
+                                class="flex items-center justify-between px-5 py-3.5 bg-charcoal/95 border-b border-gold/20 text-offwhite">
+                                <div class="flex items-center gap-2.5">
+                                    <span class="relative flex h-2.5 w-2.5">
+                                        <span
+                                            class="animate-ping absolute inline-flex h-full w-full rounded-full bg-gold opacity-75"></span>
+                                        <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-gold"></span>
+                                    </span>
+                                    <span class="text-[11px] uppercase tracking-[0.2em] font-medium">Mendoyo Dauh
+                                        Tukad</span>
+                                </div>
+
+                                <!-- Switcher Mode Peta / Satelit -->
+                                <div class="flex items-center gap-1 bg-white/10 p-1 rounded-full">
+                                    <button type="button" onclick="switchMapView('m', this)"
+                                        class="map-mode-btn active px-3 py-1 rounded-full text-[10px] uppercase tracking-wider bg-gold text-charcoal font-semibold transition-all cursor-pointer">
+                                        Peta
+                                    </button>
+                                    <button type="button" onclick="switchMapView('k', this)"
+                                        class="map-mode-btn px-3 py-1 rounded-full text-[10px] uppercase tracking-wider text-offwhite/80 hover:text-white transition-all cursor-pointer">
+                                        Satelit
+                                    </button>
+                                </div>
                             </div>
-                            <button type="button" onclick="copyText('827109345612', this)" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-gold hover:bg-gold-dark text-charcoal text-xs font-semibold transition-all cursor-pointer">
-                                <i class="fa-regular fa-copy"></i>
-                                <span>Salin</span>
-                            </button>
+
+                            <!-- Iframe Google Maps -->
+                            <div class="relative w-full h-[360px] sm:h-[400px] bg-charcoal">
+                                <iframe id="wedding-map-frame"
+                                    src="https://maps.google.com/maps?q=Mendoyo%20Dauh%20Tukad,%20Jembrana,%20Bali&t=m&z=14&ie=UTF8&iwloc=&output=embed"
+                                    class="w-full h-full border-0 transition-all duration-500" loading="lazy"
+                                    allowfullscreen referrerpolicy="no-referrer-when-downgrade"
+                                    title="Peta Lokasi Pawiwahan">
+                                </iframe>
+                            </div>
                         </div>
                     </div>
 
-                    <!-- Bank Card 2 -->
-                    <div class="luxury-card p-7 rounded-3xl bg-sage text-white shadow-editorial text-left space-y-4 reveal-right delay-200 hover:-translate-y-1 transition-transform duration-300">
-                        <div class="flex justify-between items-center">
-                            <span class="font-serif text-2xl tracking-wider">Bank Mandiri</span>
-                            <i class="fa-solid fa-wallet text-white/80 text-lg"></i>
-                        </div>
-                        <p class="text-xl tracking-[0.18em] font-medium">1450 0128 9940</p>
-                        <div class="flex justify-between items-end pt-3">
-                            <div>
-                                <p class="text-[10px] uppercase tracking-widest text-white/65">Atas Nama</p>
-                                <p class="text-sm font-medium">Nadya Ayu Larasati</p>
+                    <!-- Kartu Detail Alamat Ala Postcard (Glass Dark) -->
+                    <div class="lg:col-span-5 reveal-right delay-200">
+                        <div
+                            class="luxury-card p-7 sm:p-9 rounded-3xl bg-white/5 border border-gold/30 backdrop-blur-sm shadow-2xl space-y-6">
+                            <div class="flex items-start gap-4">
+                                <div
+                                    class="w-12 h-12 shrink-0 rounded-2xl bg-sage/20 border border-sage/35 text-gold-light flex items-center justify-center">
+                                    <i class="fa-solid fa-location-dot text-lg"></i>
+                                </div>
+                                <div class="space-y-1">
+                                    <p class="text-[10px] uppercase tracking-[0.25em] text-gold-light font-semibold">
+                                        Alamat Lengkap</p>
+                                    <h4 class="font-serif text-2xl text-offwhite leading-snug">Mendoyo Dauh Tukad</h4>
+                                    <p class="text-sm text-offwhite/75 leading-relaxed font-light">
+                                        Kec. Mendoyo, Kabupaten Jembrana, Bali
+                                    </p>
+                                </div>
                             </div>
-                            <button type="button" onclick="copyText('145001289940', this)" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-offwhite hover:bg-gold-light text-charcoal text-xs font-semibold transition-all cursor-pointer">
-                                <i class="fa-regular fa-copy"></i>
-                                <span>Salin</span>
-                            </button>
+
+                            <div class="editorial-line w-full"></div>
+
+                            <!-- Estimasi & Info Parkir -->
+                            <div class="grid grid-cols-2 gap-3 text-center">
+                                <div class="p-3.5 rounded-2xl bg-white/5 border border-gold/20">
+                                    <i class="fa-solid fa-car-side text-sage-light text-sm mb-1.5"></i>
+                                    <p class="text-[10px] uppercase tracking-widest text-offwhite/60">Akses</p>
+                                    <p class="text-xs font-medium text-offwhite mt-0.5">Mobil & Motor</p>
+                                </div>
+                                <div class="p-3.5 rounded-2xl bg-white/5 border border-gold/20">
+                                    <i class="fa-solid fa-compass text-gold-light text-sm mb-1.5"></i>
+                                    <p class="text-[10px] uppercase tracking-widest text-offwhite/60">Wilayah</p>
+                                    <p class="text-xs font-medium text-offwhite mt-0.5">Jembrana, Bali</p>
+                                </div>
+                            </div>
+
+                            <!-- Tombol Aksi -->
+                            <div class="space-y-2.5 pt-1">
+                                <a href="https://maps.app.goo.gl/xhptvmqqWNePnawU7" target="_blank" rel="noopener"
+                                    class="w-full inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-full bg-gold hover:bg-gold-light text-charcoal font-semibold text-xs uppercase tracking-[0.2em] transition-all duration-300 shadow-md hover:-translate-y-0.5">
+                                    <i class="fa-solid fa-diamond-turn-right"></i>
+                                    <span>Buka di Google Maps</span>
+                                </a>
+                                <button type="button" onclick="copyAddress(this)"
+                                    class="w-full inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full border border-gold/45 hover:bg-white/10 text-offwhite text-xs uppercase tracking-[0.18em] transition-colors cursor-pointer">
+                                    <i class="fa-regular fa-copy text-gold-light"></i>
+                                    <span>Salin Alamat</span>
+                                </button>
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -759,14 +1010,17 @@
              10. PENUTUP & FOOTER MINIMALIS
         =========================================== -->
         <footer class="px-5 sm:px-8 pt-24 pb-12 text-center space-y-6 max-w-2xl mx-auto">
-            <div class="w-16 h-16 mx-auto rounded-full border border-gold/55 flex items-center justify-center font-serif text-2xl italic text-gold-dark reveal-scale">
-                N&amp;R
+            <div
+                class="w-16 h-16 mx-auto rounded-full border border-gold/55 flex items-center justify-center font-serif text-2xl italic text-gold-dark reveal-scale">
+                A&amp;D
             </div>
             <p class="text-sm text-charcoal/75 leading-relaxed font-light reveal-up delay-100">
-                Merupakan suatu kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir untuk menyaksikan hari istimewa ini serta memberikan doa restu bagi kedua mempelai.
+                Merupakan suatu kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir untuk
+                menyaksikan hari istimewa ini serta memberikan doa restu bagi kedua mempelai.
             </p>
             <div class="editorial-line w-28 mx-auto"></div>
-            <p class="font-serif italic text-3xl sm:text-4xl text-charcoal reveal-mask delay-200">Aprilia &amp; Kadek Dwi</p>
+            <p class="font-serif italic text-3xl sm:text-4xl text-charcoal reveal-mask delay-200">Aprilia &amp; Kadek
+                Dwi</p>
             <p class="text-[11px] text-charcoal/50 tracking-[0.28em] uppercase pt-2">
                 8 Januari 2027 &bull; Jembrana, Bali
             </p>
@@ -776,16 +1030,28 @@
     <!-- ==========================================
          11. FLOATING NAVIGATION DOCK
     =========================================== -->
-    <nav id="bottom-nav" aria-label="Navigasi Undangan" class="hidden fixed bottom-5 left-1/2 -translate-x-1/2 z-40 glass-nav px-3 py-2 rounded-full shadow-glass flex items-center gap-1 sm:gap-2">
-        <a href="#home" data-section="home" class="nav-link w-10 h-10 rounded-full flex items-center justify-center text-charcoal/65 hover:text-charcoal transition-all" aria-label="Beranda"><i class="fa-solid fa-house text-sm"></i></a>
-        <a href="#couple" data-section="couple" class="nav-link w-10 h-10 rounded-full flex items-center justify-center text-charcoal/65 hover:text-charcoal transition-all" aria-label="Mempelai"><i class="fa-regular fa-heart text-sm"></i></a>
-        <a href="#event" data-section="event" class="nav-link w-10 h-10 rounded-full flex items-center justify-center text-charcoal/65 hover:text-charcoal transition-all" aria-label="Acara"><i class="fa-regular fa-calendar text-sm"></i></a>
-        <a href="#gallery" data-section="gallery" class="nav-link w-10 h-10 rounded-full flex items-center justify-center text-charcoal/65 hover:text-charcoal transition-all" aria-label="Galeri"><i class="fa-regular fa-images text-sm"></i></a>
-        <a href="#gift" data-section="gift" class="nav-link w-10 h-10 rounded-full flex items-center justify-center text-charcoal/65 hover:text-charcoal transition-all" aria-label="Hadiah"><i class="fa-solid fa-gift text-sm"></i></a>
+    <nav id="bottom-nav" aria-label="Navigasi Undangan"
+        class="hidden fixed bottom-5 left-1/2 -translate-x-1/2 z-40 glass-nav px-3 py-2 rounded-full shadow-glass flex items-center gap-1 sm:gap-2">
+        <a href="#home" data-section="home"
+            class="nav-link w-10 h-10 rounded-full flex items-center justify-center text-charcoal/65 hover:text-charcoal transition-all"
+            aria-label="Beranda"><i class="fa-solid fa-house text-sm"></i></a>
+        <a href="#couple" data-section="couple"
+            class="nav-link w-10 h-10 rounded-full flex items-center justify-center text-charcoal/65 hover:text-charcoal transition-all"
+            aria-label="Mempelai"><i class="fa-regular fa-heart text-sm"></i></a>
+        <a href="#event" data-section="event"
+            class="nav-link w-10 h-10 rounded-full flex items-center justify-center text-charcoal/65 hover:text-charcoal transition-all"
+            aria-label="Acara"><i class="fa-regular fa-calendar text-sm"></i></a>
+        <a href="#gallery" data-section="gallery"
+            class="nav-link w-10 h-10 rounded-full flex items-center justify-center text-charcoal/65 hover:text-charcoal transition-all"
+            aria-label="Galeri"><i class="fa-regular fa-images text-sm"></i></a>
+        <a href="#gift" data-section="gift"
+            class="nav-link w-10 h-10 rounded-full flex items-center justify-center text-charcoal/65 hover:text-charcoal transition-all"
+            aria-label="Hadiah"><i class="fa-solid fa-gift text-sm"></i></a>
     </nav>
 
     <!-- Toast Notification (Slide-in dari bawah) -->
-    <div id="toast" class="fixed bottom-24 left-1/2 -translate-x-1/2 z-50 px-6 py-3 rounded-full bg-charcoal text-offwhite text-xs tracking-wider shadow-2xl opacity-0 pointer-events-none transition-all duration-300 translate-y-4">
+    <div id="toast"
+        class="fixed bottom-24 left-1/2 -translate-x-1/2 z-50 px-6 py-3 rounded-full bg-charcoal text-offwhite text-xs tracking-wider shadow-2xl opacity-0 pointer-events-none transition-all duration-300 translate-y-4">
         Nomor rekening berhasil disalin!
     </div>
 
@@ -1052,6 +1318,34 @@
         }, { threshold: 0.4 });
 
         sections.forEach((sec) => sectionObserver.observe(sec));
+
+        // Switcher tampilan Google Maps: Peta (m) vs Satelit (k)
+        function switchMapView(mode, btn) {
+            const iframe = document.getElementById('wedding-map-frame');
+            if (iframe) {
+                iframe.src = `https://maps.google.com/maps?q=Mendoyo%20Dauh%20Tukad,%20Jembrana,%20Bali&t=${mode}&z=14&ie=UTF8&iwloc=&output=embed`;
+                iframe.classList.toggle('grayscale-[18%]', mode === 'm');
+            }
+            document.querySelectorAll('.map-mode-btn').forEach(b => {
+                b.classList.remove('bg-gold', 'text-charcoal', 'font-semibold');
+                b.classList.add('text-offwhite/80');
+            });
+            btn.classList.add('bg-gold', 'text-charcoal', 'font-semibold');
+            btn.classList.remove('text-offwhite/80');
+        }
+
+        // Tombol salin alamat lokasi
+        function copyAddress(btn) {
+            const address = 'Mendoyo Dauh Tukad, Kec. Mendoyo, Kabupaten Jembrana, Bali';
+            navigator.clipboard.writeText(address).then(() => {
+                const span = btn.querySelector('span');
+                const original = span.textContent;
+                span.textContent = 'Alamat Tersalin!';
+                setTimeout(() => { span.textContent = original; }, 2200);
+            });
+        }
     </script>
+
 </body>
+
 </html>
